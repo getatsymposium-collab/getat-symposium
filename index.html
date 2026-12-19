@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GETAT International Symposium 2026 | Global Integrative Medicine Summit</title>
+  <meta name="description" content="Global Integrative Medicine Summit - International Symposium on Traditional & Complementary Medicine (GETAT) in Family Medicine and Nursing Education: From Evidence to Clinic. December 3–4, 2026, Dicle University, Diyarbakır, Türkiye." />
+  <meta property="og:title" content="GETAT International Symposium 2026 | Global Integrative Medicine Summit" />
+  <meta property="og:description" content="Traditional & Complementary Medicine (GETAT) in Family Medicine and Nursing Education: From Evidence to Clinic. December 3–4, 2026 | Diyarbakır, Türkiye." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://getatsymposium.org" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #13294B;
+      --navy-dark: #0B1B33;
+      --green: #1E6B52;
+      --green-light: #E8F3EE;
+      --gold: #C59B43;
+      --gold-light: #F6EFE0;
+      --bg: #F9FAF8;
+      --surface: #FFFFFF;
+      --text: #1E293B;
+      --muted: #526075;
+      --border: #E2E8F0;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(19, 41, 75, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Institutional Bar */
+    .top-bar {
+      background: var(--navy-dark);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 9px 0;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .nav-cta {
+      background: var(--green);
+      color: #fff !important;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem !important;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: #165440;
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 11px;
+      color: var(--navy);
+      cursor: pointer;
+      font-size: 1.2rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(155deg, var(--navy) 0%, #17365D 55%, #184E43 100%);
+      color: #fff;
+      padding: 78px 0 88px;
+      overflow: hidden;
+    }
+
+    .hero-leaf {
+      position: absolute;
+      opacity: 0.1;
+      pointer-events: none;
+      width: 340px;
+      height: 340px;
+    }
+
+    .hero-leaf.left {
+      left: -60px;
+      bottom: -40px;
+    }
+
+    .hero-leaf.right {
+      right: -50px;
+      top: -30px;
+      transform: rotate(180deg);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .symposium-badge {
+      display: inline-block;
+      background: rgba(197, 155, 67, 0.18);
+      border: 1px solid var(--gold);
+      color: #F4D896;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 7px 20px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .slogan-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .slogan-line {
+      height: 1px;
+      width: 48px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .slogan-text {
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #F2D28B;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.45rem);
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+
+    .hero h1 span {
+      color: #9EE2C8;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 740px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Countdown */
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+
+    .cd-box {
+      min-width: 78px;
+      background: rgba(11, 27, 51, 0.55);
+      border: 1px solid rgba(197, 155, 67, 0.45);
+      border-radius: 12px;
+      padding: 12px 10px;
+    }
+
+    .cd-num {
+      display: block;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #F4D896;
+      line-height: 1.1;
+    }
+
+    .cd-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy-dark);
+    }
+
+    .btn-gold:hover {
+      background: #D6AE58;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .btn-green:hover {
+      background: #165440;
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      color: var(--green);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .section-divider {
+      width: 68px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--green), var(--gold));
+      margin: 0 auto 14px;
+      border-radius: 999px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* About & Chair Grid */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .chair-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--gold);
+    }
+
+    .chair-avatar-wrap {
+      width: 144px;
+      height: 144px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--green), var(--gold));
+    }
+
+    .chair-avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: var(--navy);
+      color: #F4D896;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+    }
+
+    .chair-role {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+
+    .chair-name {
+      font-size: 1.55rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .chair-affil {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .about-text-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-text-card h3 {
+      font-size: 1.75rem;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .about-text-card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-size: 0.97rem;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .highlight-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--green);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .highlight-item strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green);
+      margin-bottom: 4px;
+    }
+
+    .highlight-item span {
+      font-size: 0.92rem;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Topics Grid */
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 20px;
+    }
+
+    .topic-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 20px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .topic-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .topic-icon {
+      width: 62px;
+      height: 62px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--green-light);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+    }
+
+    .topic-card h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .topic-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Dates Grid */
+    .dates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .date-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--green);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .date-card.featured {
+      border-top-color: var(--gold);
+      background: linear-gradient(180deg, #FFFDF8 0%, #FFFFFF 100%);
+    }
+
+    .date-value {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .date-label {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Committees */
+    .committees-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .committee-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .committee-box h3 {
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .committee-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .committee-list li {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+
+    .committee-list strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .committee-list span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Program Tabs */
+    .tab-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--navy);
+      border: 1.5px solid var(--border);
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .program-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .program-item {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .program-time {
+      font-weight: 700;
+      color: var(--green);
+      font-size: 0.92rem;
+    }
+
+    .program-title {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .program-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Registration & Forms */
+    .reg-wrapper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-panel {
+      display: none;
+    }
+
+    .form-panel.active {
+      display: block;
+    }
+
+    .form-header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--green-light);
+      border: 1px solid #C6E2D6;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-header-bar h3 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .form-header-bar p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .guidelines-box {
+      background: var(--gold-light);
+      border: 1px solid #E5D2A4;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .guidelines-box ul {
+      margin-left: 18px;
+      margin-top: 6px;
+    }
+
+    .iframe-container {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .iframe-container iframe {
+      width: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .contact-card p, .contact-card a {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .contact-card a {
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: rgba(255, 255, 255, 0.82);
+      padding: 52px 0 28px;
+      border-top: 4px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 34px;
+    }
+
+    .footer-brand h3 {
+      color: #fff;
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .footer-slogan {
+      color: #F2D28B;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .footer-col h4 {
+      color: #fff;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .footer-col a:hover {
+      color: #F2D28B;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .about-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: inline-block;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .program-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .reg-wrapper {
+        padding: 18px;
+      }
+      .slogan-line {
+        width: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Institutional Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Republic of Türkiye • Dicle University • Atatürk Faculty of Health Sciences – Nursing</span>
+      <span>Supported by DÜBAP (Project No: ASBF.26.023)</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-title">GETAT Symposium 2026</span>
+        <span class="brand-sub" id="nav-slogan">GLOBAL INTEGRATIVE MEDICINE SUMMIT</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#dates">Important Dates</a></li>
+        <li><a href="#committees">Committees</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#registration" class="nav-cta">Register / Submit</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <!-- Botanical Leaf Line Art -->
+    <svg class="hero-leaf left" viewBox="0 0 200 200" fill="none" stroke="#FFFFFF" stroke-width="1.4">
+      <path d="M20 180 C60 120, 110 70, 175 25" />
+      <path d="M55 140 C35 110, 45 75, 85 75 C85 115, 70 130, 55 140 Z" />
+      <path d="M95 102 C80 70, 95 40, 132 42 C130 78, 112 94, 95 102 Z" />
+      <path d="M78 122 C110 132, 145 120, 150 85 C115 88, 92 104, 78 122 Z" />
+    </svg>
+    <svg class="hero-leaf right" viewBox="0 0 200 200" fill="none" stroke="#FFFFFF" stroke-width="1.4">
+      <path d="M20 180 C60 120, 110 70, 175 25" />
+      <path d="M55 140 C35 110, 45 75, 85 75 C85 115, 70 130, 55 140 Z" />
+      <path d="M95 102 C80 70, 95 40, 132 42 C130 78, 112 94, 95 102 Z" />
+      <path d="M78 122 C110 132, 145 120, 150 85 C115 88, 92 104, 78 122 Z" />
+    </svg>
+
+    <div class="container hero-content">
+      <div class="symposium-badge">International Symposium</div>
+
+      <div class="slogan-row">
+        <span class="slogan-line"></span>
+        <span class="slogan-text" id="hero-slogan">GLOBAL INTEGRATIVE MEDICINE SUMMIT</span>
+        <span class="slogan-line"></span>
+      </div>
+
+      <h1>Traditional &amp; Complementary Medicine (GETAT) in Family Medicine and Nursing Education: <span>From Evidence to Clinic</span></h1>
+
+      <p class="hero-subtitle">
+        Bringing together family physicians, nursing students, academics, and international researchers to advance evidence-based integrative healthcare practices.
+      </p>
+
+      <div class="hero-meta">
+        <div class="meta-pill">📅 <span id="hero-date">December 3–4, 2026</span></div>
+        <div class="meta-pill">📍 <span id="hero-venue">Dicle University, Diyarbakır, Türkiye</span></div>
+        <div class="meta-pill">👥 <span>Expected Attendance: 300+ Participants</span></div>
+      </div>
+
+      <div class="countdown" id="countdown" aria-label="Countdown to symposium">
+        <div class="cd-box"><span class="cd-num" id="cd-days">--</span><span class="cd-label">Days</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-hours">--</span><span class="cd-label">Hours</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-mins">--</span><span class="cd-label">Minutes</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-secs">--</span><span class="cd-label">Seconds</span></div>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="openRegistrationTab('presenter')">Submit Abstract (Presenters)</button>
+        <button class="btn btn-outline-light" onclick="openRegistrationTab('attendee')">Register as Attendee (Listeners)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Chair Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Welcome &amp; Invitation</span>
+        <h2>About the Symposium</h2>
+        <div class="section-divider"></div>
+        <p>Bridging scientific evidence with primary care and clinical nursing education.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="chair-card">
+          <div class="chair-avatar-wrap" id="chair-avatar-wrap">
+            <div class="chair-avatar">YO</div>
+          </div>
+          <div class="chair-role">Symposium Chair</div>
+          <h3 class="chair-name" id="chair-name">Yeter Durgun Ozan</h3>
+          <p class="chair-affil" id="chair-affil">
+            Atatürk Faculty of Health Sciences – Department of Nursing<br />
+            Dicle University, Diyarbakır, Türkiye
+          </p>
+        </div>
+
+        <div class="about-text-card">
+          <h3>Dear Colleagues and Students,</h3>
+          <p>
+            We are honored to invite you to the <strong>International Symposium on Traditional &amp; Complementary Medicine (GETAT) in Family Medicine and Nursing Education: From Evidence to Clinic</strong>, hosted in Diyarbakır, Türkiye on <strong>December 3–4, 2026</strong>.
+          </p>
+          <p>
+            Organized by Dicle University (Atatürk Faculty of Health Sciences – Department of Nursing) in collaboration with the University of Health Sciences and supported by the Dicle University Scientific Research Projects Coordination Office (DÜBAP, Project No: ASBF.26.023), this two-day summit provides an international academic platform for sharing rigorous clinical evidence, educational models, and interdisciplinary perspectives in integrative medicine.
+          </p>
+
+          <div class="highlight-grid">
+            <div class="highlight-item">
+              <strong>Target Audience</strong>
+              <span>Family Physicians &amp; Nursing Students (Diyarbakır, Van, Bitlis, Mardin, Siirt &amp; International)</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Organizing Institutions</strong>
+              <span>Dicle University &amp; University of Health Sciences</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Supporting Institution</strong>
+              <span>DÜBAP Coordination Office (ASBF.26.023)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics Section -->
+  <section id="topics" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Scientific Scope</span>
+        <h2>Symposium Topics</h2>
+        <div class="section-divider"></div>
+        <p>Oral and poster presentations are welcome across five core integrative medicine tracks.</p>
+      </div>
+
+      <div class="topics-grid">
+        <div class="topic-card">
+          <div class="topic-icon">🌿</div>
+          <h3>Phytotherapy</h3>
+          <p>Evidence-based herbal medicine, clinical safety, herb-drug interactions, and primary care integration.</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🪡</div>
+          <h3>Acupuncture</h3>
+          <p>Clinical trials, pain management, neurophysiological mechanisms, and integrative patient care.</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">💧</div>
+          <h3>Aromatherapy</h3>
+          <p>Essential oils in nursing care, symptom management, anxiety reduction, and standardized clinical protocols.</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🫧</div>
+          <h3>Cupping Therapy</h3>
+          <p>Wet and dry cupping applications, safety standards, clinical efficacy, and regulatory frameworks.</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🩺</div>
+          <h3>Evidence-Based Clinical Practices</h3>
+          <p>Curriculum design in family medicine and nursing education, systematic reviews, and clinical guidelines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Dates -->
+  <section id="dates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Key Deadlines</span>
+        <h2>Important Dates</h2>
+        <div class="section-divider"></div>
+        <p>Please note the key submission and registration milestones below.</p>
+      </div>
+      <div class="dates-grid" id="dates-grid"></div>
+    </div>
+  </section>
+
+  <!-- Committees -->
+  <section id="committees" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Leadership</span>
+        <h2>Symposium Committees</h2>
+        <div class="section-divider"></div>
+        <p>Distinguished academics guiding the scientific quality and organization of the summit.</p>
+      </div>
+
+      <div class="committees-grid">
+        <div class="committee-box">
+          <h3>Organizing Committee</h3>
+          <ul class="committee-list" id="organizing-list"></ul>
+        </div>
+        <div class="committee-box">
+          <h3>Scientific Committee</h3>
+          <ul class="committee-list" id="scientific-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scientific Program -->
+  <section id="program">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Schedule</span>
+        <h2>Scientific Program</h2>
+        <div class="section-divider"></div>
+        <p>Two days of keynote lectures, panels, and oral/poster presentation sessions.</p>
+      </div>
+
+      <div class="tab-bar">
+        <button class="tab-btn active" id="btn-day1" onclick="switchProgramDay('day1')">Day 1 — December 3, 2026</button>
+        <button class="tab-btn" id="btn-day2" onclick="switchProgramDay('day2')">Day 2 — December 4, 2026</button>
+      </div>
+
+      <div class="program-list" id="program-list"></div>
+    </div>
+  </section>
+
+  <!-- Registration & Abstract Submission -->
+  <section id="registration" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Online Forms</span>
+        <h2>Registration &amp; Abstract Submission</h2>
+        <div class="section-divider"></div>
+        <p>Select your participation type below to submit a plain-text abstract or register as an attendee.</p>
+      </div>
+
+      <div class="tab-bar">
+        <button class="tab-btn active" id="tab-btn-presenter" onclick="switchRegTab('presenter')">
+          1. Abstract Submission (Presenters)
+        </button>
+        <button class="tab-btn" id="tab-btn-attendee" onclick="switchRegTab('attendee')">
+          2. Attendee Registration (Listeners)
+        </button>
+      </div>
+
+      <div class="reg-wrapper">
+        <!-- Presenter Form Panel -->
+        <div class="form-panel active" id="panel-presenter">
+          <div class="form-header-bar">
+            <div>
+              <h3>Abstract Submission Form (Presenters)</h3>
+              <p>Submit your abstract title, plain-text abstract, and keywords directly below.</p>
+            </div>
+            <a id="presenter-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-green">
+              Open Form in New Tab ↗
+            </a>
+          </div>
+
+          <div class="guidelines-box">
+            <strong>Plain-Text Abstract Guidelines:</strong>
+            <ul>
+              <li>No file upload is required; enter your <strong>Abstract Title</strong>, <strong>Abstract Text</strong> (max 300–350 words / 2,500 characters), and <strong>3–5 Keywords</strong> in plain text.</li>
+              <li>Recommended structure: <em>Aim, Methods, Results, Conclusion</em>.</li>
+              <li>Accepted abstracts will be published in the Symposium Abstract Book.</li>
+            </ul>
+          </div>
+
+          <div class="iframe-container">
+            <iframe id="presenter-iframe" height="1100" title="Abstract Submission Form" loading="lazy">Loading…</iframe>
+          </div>
+        </div>
+
+        <!-- Attendee Form Panel -->
+        <div class="form-panel" id="panel-attendee">
+          <div class="form-header-bar">
+            <div>
+              <h3>Attendee Registration Form (Listeners)</h3>
+              <p>Register to attend symposium sessions and receive your Certificate of Participation.</p>
+            </div>
+            <a id="attendee-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-green">
+              Open Form in New Tab ↗
+            </a>
+          </div>
+
+          <div class="guidelines-box">
+            <strong>Attendee Information:</strong>
+            <ul>
+              <li>Please enter your <strong>Full Name</strong> carefully; it will be printed on your Certificate of Participation exactly as submitted.</li>
+              <li>For group inquiries or assistance, contact <strong>getatsymposium@gmail.com</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="iframe-container">
+            <iframe id="attendee-iframe" height="1000" title="Attendee Registration Form" loading="lazy">Loading…</iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Secretariat &amp; Venue</span>
+        <h2>Contact &amp; Location</h2>
+        <div class="section-divider"></div>
+        <p>Reach out to the symposium secretariat for scientific or organizational inquiries.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Symposium Secretariat</h3>
+          <p>Email: <a id="contact-email" href="mailto:getatsymposium@gmail.com">getatsymposium@gmail.com</a></p>
+          <p>Official Website: <a href="https://getatsymposium.org">getatsymposium.org</a></p>
+          <p>University Portal: <a href="https://www.dicle.edu.tr" target="_blank" rel="noopener noreferrer">www.dicle.edu.tr</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Symposium Venue</h3>
+          <p><strong>Dicle University Campus</strong></p>
+          <p>Atatürk Faculty of Health Sciences</p>
+          <p>Sur / Diyarbakır, Türkiye</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Institutional Support</h3>
+          <p><strong>DÜBAP Coordination Office</strong></p>
+          <p>Dicle University Scientific Research Projects</p>
+          <p>Project No: <strong>ASBF.26.023</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GETAT International Symposium 2026</h3>
+          <div class="footer-slogan" id="footer-slogan">GLOBAL INTEGRATIVE MEDICINE SUMMIT</div>
+          <p>
+            Traditional &amp; Complementary Medicine (GETAT) in Family Medicine and Nursing Education: From Evidence to Clinic. Hosted by Dicle University, Diyarbakır, Türkiye.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Symposium</a></li>
+            <li><a href="#topics">Symposium Topics</a></li>
+            <li><a href="#dates">Important Dates</a></li>
+            <li><a href="#program">Scientific Program</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Participation</h4>
+          <ul>
+            <li><a href="#registration" onclick="openRegistrationTab('presenter')">Abstract Submission</a></li>
+            <li><a href="#registration" onclick="openRegistrationTab('attendee')">Attendee Registration</a></li>
+            <li><a href="#committees">Committees</a></li>
+            <li><a href="mailto:getatsymposium@gmail.com">getatsymposium@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 GETAT International Symposium — Dicle University. All rights reserved.</span>
+        <span>Supported by DÜBAP Coordination Office (ASBF.26.023)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================================
+       SYMPOSIUM CONFIGURATION (Sürdürülebilir Güncelleme Alanı)
+       Tarihleri, kurulları, programı, başkan fotoğrafını veya form linklerini
+       yalnızca bu alandan düzenleyerek tüm siteyi anında güncelleyebilirsiniz.
+       ========================================================================= */
+    const SYMPOSIUM_CONFIG = {
+      slogan: "GLOBAL INTEGRATIVE MEDICINE SUMMIT",
+      eventStartDateISO: "2026-12-03T09:00:00+03:00",
+      dateDisplay: "December 3–4, 2026",
+      venueDisplay: "Dicle University, Diyarbakır, Türkiye",
+      email: "getatsymposium@gmail.com",
+
+      // Başkan fotoğrafı için dosyayı bu klasöre (getat-site) "chair.jpg" adıyla koyup
+      // aşağıyı chairPhotoUrl: "chair.jpg" yapmanız yeterlidir.
+      chairName: "Yeter Durgun Ozan",
+      chairAffiliation: "Atatürk Faculty of Health Sciences – Department of Nursing, Dicle University, Diyarbakır, Türkiye",
+      chairPhotoUrl: "",
+
+      // Canlı Google Forms Bağlantıları
+      presenterFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe9xb_FlIRn59gCY5sA5mfjPIxRA3MrmskU0C4UdJUJmNJ1bA/viewform?embedded=true",
+      attendeeFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd3n7qs03en7P5dKUoike2cLpI7U4qDjhHsYoEWvMO0e-bpzw/viewform?embedded=true",
+
+      // Önemli Tarihler
+      importantDates: [
+        { date: "October 30, 2026", label: "Abstract Submission Deadline", featured: false },
+        { date: "November 10, 2026", label: "Notification of Abstract Acceptance", featured: false },
+        { date: "November 20, 2026", label: "Announcement of Scientific Program", featured: false },
+        { date: "December 3–4, 2026", label: "Symposium Dates (Diyarbakır)", featured: true }
+      ],
+
+      // Düzenleme Kurulu
+      organizingCommittee: [
+        { name: "Yeter Durgun Ozan (Symposium Chair)", affiliation: "Dicle University, Atatürk Faculty of Health Sciences – Nursing" },
+        { name: "Organizing Committee Members", affiliation: "To be announced — Dicle University & University of Health Sciences" }
+      ],
+
+      // Bilim Kurulu
+      scientificCommittee: [
+        { name: "National & International Scientific Board", affiliation: "Full list of Scientific Committee members will be announced shortly." }
+      ],
+
+      // Bilimsel Program
+      program: {
+        day1: [
+          { time: "08:30 – 09:30", title: "Registration & Welcome Coffee", desc: "Participant check-in and symposium kit distribution." },
+          { time: "09:30 – 10:30", title: "Opening Ceremony & Keynote Lecture", desc: "Welcome remarks by Symposium Chair Yeter Durgun Ozan and institutional leaders." },
+          { time: "10:45 – 12:15", title: "Panel I: Evidence-Based Phytotherapy & Aromatherapy", desc: "Clinical evidence and safety in primary care and nursing education." },
+          { time: "13:30 – 15:30", title: "Oral Presentation Sessions (Track A & B)", desc: "Selected scientific abstracts in family medicine and nursing." },
+          { time: "15:45 – 17:00", title: "Poster Presentations & Networking", desc: "Moderated poster tour and interdisciplinary discussion." }
+        ],
+        day2: [
+          { time: "09:00 – 10:30", title: "Panel II: Acupuncture & Cupping Therapy in Clinical Practice", desc: "Standardized protocols, clinical efficacy, and regulatory perspectives." },
+          { time: "10:45 – 12:15", title: "Workshop: Integrating GETAT into Nursing & Medical Curricula", desc: "Interactive session for educators, family physicians, and nursing students." },
+          { time: "13:30 – 15:30", title: "Oral Presentation Sessions (Track C & D)", desc: "Evidence-based clinical practices and regional health studies." },
+          { time: "15:45 – 16:45", title: "Closing Panel, Final Declaration & Certificates", desc: "Symposium evaluation, closing remarks, and certificate distribution." }
+        ]
+      }
+    };
+
+    /* ================= RENDERING & INTERACTIVITY ================= */
+    function initSite() {
+      document.getElementById("nav-slogan").textContent = SYMPOSIUM_CONFIG.slogan;
+      document.getElementById("hero-slogan").textContent = SYMPOSIUM_CONFIG.slogan;
+      document.getElementById("footer-slogan").textContent = SYMPOSIUM_CONFIG.slogan;
+      document.getElementById("hero-date").textContent = SYMPOSIUM_CONFIG.dateDisplay;
+      document.getElementById("hero-venue").textContent = SYMPOSIUM_CONFIG.venueDisplay;
+      document.getElementById("chair-name").textContent = SYMPOSIUM_CONFIG.chairName;
+      document.getElementById("chair-affil").textContent = SYMPOSIUM_CONFIG.chairAffiliation;
+
+      // Başkan fotoğrafı varsa yükle
+      if (SYMPOSIUM_CONFIG.chairPhotoUrl) {
+        document.getElementById("chair-avatar-wrap").innerHTML =
+          `<img class="chair-avatar" src="${SYMPOSIUM_CONFIG.chairPhotoUrl}" alt="${SYMPOSIUM_CONFIG.chairName}" />`;
+      }
+
+      // Google Formlarını bağla
+      const pIframe = document.getElementById("presenter-iframe");
+      const aIframe = document.getElementById("attendee-iframe");
+      pIframe.src = SYMPOSIUM_CONFIG.presenterFormUrl;
+      aIframe.src = SYMPOSIUM_CONFIG.attendeeFormUrl;
+
+      document.getElementById("presenter-external-link").href =
+        SYMPOSIUM_CONFIG.presenterFormUrl.replace("?embedded=true", "");
+      document.getElementById("attendee-external-link").href =
+        SYMPOSIUM_CONFIG.attendeeFormUrl.replace("?embedded=true", "");
+
+      // Önemli tarihler
+      const datesGrid = document.getElementById("dates-grid");
+      datesGrid.innerHTML = SYMPOSIUM_CONFIG.importantDates.map(item => `
+        <div class="date-card ${item.featured ? 'featured' : ''}">
+          <div class="date-value">${item.date}</div>
+          <div class="date-label">${item.label}</div>
+        </div>
+      `).join("");
+
+      // Kurullar
+      document.getElementById("organizing-list").innerHTML = SYMPOSIUM_CONFIG.organizingCommittee.map(m => `
+        <li><strong>${m.name}</strong><span>${m.affiliation}</span></li>
+      `).join("");
+
+      document.getElementById("scientific-list").innerHTML = SYMPOSIUM_CONFIG.scientificCommittee.map(m => `
+        <li><strong>${m.name}</strong><span>${m.affiliation}</span></li>
+      `).join("");
+
+      // Program 1. Gün
+      switchProgramDay("day1");
+
+      // Geri Sayım
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    }
+
+    function updateCountdown() {
+      const target = new Date(SYMPOSIUM_CONFIG.eventStartDateISO).getTime();
+      const now = Date.now();
+      const diff = target - now;
+
+      if (diff <= 0) {
+        document.getElementById("countdown").innerHTML =
+          '<div class="meta-pill">Symposium Event is Live / Completed</div>';
+        return;
+      }
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    function switchProgramDay(dayKey) {
+      document.getElementById("btn-day1").classList.toggle("active", dayKey === "day1");
+      document.getElementById("btn-day2").classList.toggle("active", dayKey === "day2");
+      const items = SYMPOSIUM_CONFIG.program[dayKey] || [];
+      document.getElementById("program-list").innerHTML = items.map(item => `
+        <div class="program-item">
+          <div class="program-time">${item.time}</div>
+          <div>
+            <div class="program-title">${item.title}</div>
+            <div class="program-desc">${item.desc}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function switchRegTab(tab) {
+      document.getElementById("tab-btn-presenter").classList.toggle("active", tab === "presenter");
+      document.getElementById("tab-btn-attendee").classList.toggle("active", tab === "attendee");
+      document.getElementById("panel-presenter").classList.toggle("active", tab === "presenter");
+      document.getElementById("panel-attendee").classList.toggle("active", tab === "attendee");
+    }
+
+    function openRegistrationTab(tab) {
+      switchRegTab(tab);
+      document.getElementById("registration").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Mobile Menu
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    document.addEventListener("DOMContentLoaded", initSite);
+  </script>
+</body>
+</html>
